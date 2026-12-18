@@ -1,4 +1,4 @@
-🏫 **Media Studies 200: Intro to Media Studies (DRAFT)**     
+🏫 **Media Studies 200: Intro to Media Studies**     
 🎓 Intended for 21 undergraduate students     
 📆 Spring 2027 at UVic | CRN: 24190 | Req: AWR    
 🪑 M and Th, 2:30-3:50pm | 1.5 units   
@@ -82,7 +82,7 @@ You do *not* need to purchase a textbook or any primary sources for this course,
 
 I am asking you to complete five assignments this term. 
 
-* **[Exit Tickets**](https://jentery.github.io/mdia200v8/exittickets.html)**: 15% of your final grade (12 of them, each due by the end of class on the day prompted)
+* **[Exit Tickets](https://jentery.github.io/mdia200v8/exittickets.html)**: 15% of your final grade (12 of them, each due by the end of class on the day prompted)
 * **First Exam**: 15% of your final grade (on Monday, February 1st)
 * **[Media Practice Worksheet](https://jentery.github.io/mdia200v8/worksheet.html)**: 25% of your final grade (due by Monday, March 1st)
 * **Second Exam**: 20% of your final grade (on Monday, March 22nd)
